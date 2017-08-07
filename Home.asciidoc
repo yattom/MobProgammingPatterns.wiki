@@ -1,0 +1,7 @@
+Welcome to the MobProgammingPatterns wiki!
+
+== Patterns
+
+* みなが一つのために
+* モブっぽい設計
+
