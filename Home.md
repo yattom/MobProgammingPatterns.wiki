@@ -78,5 +78,4 @@ Welcome to the MobProgammingPatterns wiki!
 # 貢献者
 
 * やっとむ(最初に作った人) tsutomu.yasui@gmail.com https://www.facebook.com/yattom https://twitter.com/yattom/ https://www.linkedin.com/in/yattom/
-* あらい(ジョインした人) https://www.facebook.com/araratakeshi https://twitter.com/araratakeshi/
-
+* あらい(コラボレータ) https://www.facebook.com/araratakeshi https://twitter.com/araratakeshi/
