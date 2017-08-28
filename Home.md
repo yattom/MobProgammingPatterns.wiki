@@ -47,6 +47,8 @@ Welcome to the MobProgammingPatterns wiki!
   * モブプログラミングセッションは疲労が激しいので、1日にできる時間は限られるし、休憩時間の取り方も考えた方がよい。
 * エキスパートジョイン
   * メンバーの知識やスキルでスタックしている時、その分野のエキスパート・リードエンジニアがジョインすることで、その文脈での提案・貢献があり、プロジェクトが一気に加速し、メンバー全員が同時に成長する。
+* 小さなお祝い
+  * サンプルコードが動いた、書いたテストコードが失敗することを確認できた、書いたテストが通った、などなど、小さなステップを通過するたびに(拍手やガッツポーズで)小さくお祝いすると、楽しさがアップするみたい。
 
 直接見てないけれど、どこかにありそうな気がするものたち…
 
@@ -79,3 +81,4 @@ Welcome to the MobProgammingPatterns wiki!
 
 * やっとむ(最初に作った人) tsutomu.yasui@gmail.com https://www.facebook.com/yattom https://twitter.com/yattom/ https://www.linkedin.com/in/yattom/
 * あらい(コラボレータ) https://www.facebook.com/araratakeshi https://twitter.com/araratakeshi/
+* あんどう(コラボレータ) https://twitter.com/nobiinu_and
