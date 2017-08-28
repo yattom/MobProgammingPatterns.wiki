@@ -45,6 +45,8 @@ Welcome to the MobProgammingPatterns wiki!
   * モブに参加しているのが辛い気分になったら、参加しなくてよい。楽しくない、感情的になりすぎる、落ち着かない、など理由は何でも構わない。貢献できないなら、いなくてよい。貢献できるようになったらまた戻ってくる。
 * 休憩時間
   * モブプログラミングセッションは疲労が激しいので、1日にできる時間は限られるし、休憩時間の取り方も考えた方がよい。
+* エキスパートジョイン
+  * メンバーの知識やスキルでスタックしている時、その分野のエキスパート・リードエンジニアがジョインすることで、その文脈での提案・貢献があり、一気に加速・成長が見込める。
 
 直接見てないけれど、どこかにありそうな気がするものたち…
 
@@ -76,5 +78,5 @@ Welcome to the MobProgammingPatterns wiki!
 # 貢献者
 
 * やっとむ(最初に作った人) tsutomu.yasui@gmail.com https://www.facebook.com/yattom https://twitter.com/yattom/ https://www.linkedin.com/in/yattom/
-
+* あらい(ジョインした人) https://www.facebook.com/araratakeshi https://twitter.com/araratakeshi/
 
